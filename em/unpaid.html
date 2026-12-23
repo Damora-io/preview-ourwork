@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
+  <meta name="description" content="The payment was not finished, so no spot is being held">
+  <title>The Commons</title>
+  <!--[if mso]>
+  <noscript><xml><o:OfficeDocumentSettings><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+  <![endif]-->
+  <style>
+    :root { color-scheme: light dark; supported-color-schemes: light dark; }
+    body, table, td, p, a, li, blockquote { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    img { -ms-interpolation-mode: bicubic; border: 0; height: auto; line-height: 100%; outline: none; text-decoration: none; }
+    body { margin: 0 !important; padding: 0 !important; width: 100% !important; }
+
+    /* ---------------------------------------------------------------
+       TRUE DARK MODE.
+       The light design above is the BASELINE and must be correct with no
+       media query applied: that is what Gmail renders (it ignores
+       prefers-color-scheme and force-inverts instead).
+       Clients that DO honour the query (Apple Mail iOS/macOS, Outlook.com,
+       Thunderbird) get the palette below. Inline styles beat media queries
+       in email, which is why every rule here is !important and every element
+       that changes carries a surface class.
+       The brand surface is intentionally absent from the overrides except to
+       re-assert itself: same blue, same white text, in both modes.
+       --------------------------------------------------------------- */
+    @media (prefers-color-scheme: dark) {
+      .s-page-bg { background-color: #121217 !important; }
+      .s-card-bg { background-color: #1d1d24 !important; border-color: #34343f !important; }
+
+      .s-page { background-color: #121217 !important; color: #f1f1f5 !important; }
+      .s-page.s-muted { color: #a9a9b8 !important; }
+
+      .s-card { background-color: #1d1d24 !important; color: #f4f4f8 !important; }
+      .s-card.s-muted { color: #b3b3c2 !important; }
+
+      /* Unchanged in dark mode: the blue block and the buttons. */
+      .s-brand { background-color: #2932A3 !important; background-image: linear-gradient(#2932A3, #2932A3) !important; color: #ffffff !important; }
+      /* Social icon chips stay white in both modes: the artwork is brand blue. */
+      .s-chip { background-color: #ffffff !important; background-image: linear-gradient(#ffffff, #ffffff) !important; }
+    }
+    /* Gmail mobile tags what it repainted: data-ogsb = background it changed,
+       data-ogsc = colour it changed. Only hook available post-inversion. */
+    [data-ogsb] .s-brand, [data-ogsb].s-brand,
+    [data-ogsc] .s-brand, [data-ogsc].s-brand { background-color: #2932A3 !important; background-image: linear-gradient(#2932A3, #2932A3) !important; color: #ffffff !important; }
+
+    .button:hover { background-color: #232B8C !important; background-image: linear-gradient(#232B8C, #232B8C) !important; }
+
+    @media screen and (max-width: 600px) {
+      .container { width: 100% !important; }
+      .content-card { padding: 26px 22px !important; }
+      .logo { max-width: 150px !important; }
+    }
+  </style>
+</head>
+<body class="s-page-bg" style="margin: 0; padding: 0; background-color: #f2f2f5; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;">
+  <div style="display: none; max-height: 0; overflow: hidden;">The payment was not finished, so no spot is being held</div>
+
+  <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" bgcolor="#f2f2f5" class="s-page-bg" style="background-color: #f2f2f5; color: #1f1f24;">
+    <tr>
+      <td align="center" class="s-page-bg" style="padding: 36px 18px; background-color: #f2f2f5; color: #1f1f24;">
+
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="600" class="container s-page-bg" style="max-width: 600px; width: 100%; background-color: #f2f2f5;">
+
+          <!-- Brand lockup. White wordmark on the blue surface, so it reads
+               whatever the client does with the shell. -->
+          <tr>
+            <td align="center" class="s-page-bg" style="background-color: #f2f2f5; padding-bottom: 28px;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="border-collapse: separate;">
+                <tr>
+                  <td class="s-brand" align="center" bgcolor="#2932A3" style="background-color: #2932A3; background-image: linear-gradient(#2932A3, #2932A3); color: #ffffff; border-radius: 14px; padding: 24px 38px;">
+                    <a target="_blank" rel="noopener" class="s-brand" style="display: block; text-decoration: none; border: 0; outline: none; background-color: #2932A3; background-image: linear-gradient(#2932A3, #2932A3); color: #ffffff; line-height: 0;"><img src="e26df35a.png" width="180" alt="The Commons, Mississauga" border="0" class="logo s-brand" style="max-width: 180px; width: 180px; height: auto; display: block; border: 0; outline: none; background-color: #2932A3; background-image: linear-gradient(#2932A3, #2932A3); color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 18px; font-weight: 700; line-height: 1.4; text-decoration: none;" /></a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Content card -->
+          <tr>
+            <td class="s-page-bg" style="background-color: #f2f2f5;">
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" bgcolor="#ffffff" class="s-card-bg" style="background-color: #ffffff; color: #1f1f24; border-radius: 12px;">
+                <tr>
+                  <td class="content-card s-card-bg" style="padding: 36px 34px; background-color: #ffffff; color: #1f1f24;">
+<h1 class="s-card" style="margin: 0 0 12px 0; background-color: #ffffff; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 26px; font-weight: 700; line-height: 1.25; text-align: center;">Your spot isn't booked yet</h1>
+<p class="s-card" style="margin: 0 0 26px 0; background-color: #ffffff; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 400; line-height: 1.6; text-align: center;">You got to the payment page for Coach Khan's programs at The Commons, but the payment was not finished. No spot is being held.</p>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" class="s-card-bg" style="background-color: #ffffff;"><tr>
+      <td class="s-card-bg" style="background-color: #ffffff; padding: 16px 0; border-top: 1px solid #e6e6ec;"><p class="s-card" style="margin: 0; background-color: #ffffff; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; font-weight: 700; line-height: 1.6; text-align: left;">Coach Khan's Holiday Camp</p><p class="s-card" style="margin: 0; background-color: #ffffff; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.6; text-align: left;">Dec 28 to 30, 2026 · 10am to 12:30pm</p></td>
+    </tr></table>
+
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" class="s-card-bg" style="background-color: #ffffff; margin-top: 26px;"><tr><td align="center" class="s-card-bg" style="background-color: #ffffff;">
+      <table role="presentation" cellspacing="0" cellpadding="0" border="0"><tr><td align="center" class="s-brand" bgcolor="#2932A3" style="background-color: #2932A3; border-radius: 8px;">
+        <a class="button s-brand" style="display: inline-block; background-color: #2932A3; color: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 17px; font-weight: 700; text-decoration: none; padding: 16px 36px; border-radius: 8px;">Finish signing up</a>
+      </td></tr></table>
+    </td></tr></table>
+<p class="s-card" style="margin: 26px 0 0 0; background-color: #ffffff; color: #1f1f24; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 15px; font-weight: 400; line-height: 1.6; text-align: center;">Trouble paying, or a question? Reply to this email and we will help.</p>
+<p class="s-card s-muted" style="margin: 18px 0 0 0; background-color: #ffffff; color: #54545e; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; text-align: center;">Changed your mind? Ignore this, we will not send another one. You are getting it because you started signing up at the-commons.ca. <a data-resend-no-track class="s-card s-muted" style="background-color: #ffffff; color: #54545e; text-decoration: underline;">Unsubscribe</a></p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer on the page shell. CASL: identify the sender and give the
+               full mailing address on every message. -->
+          <tr>
+            <td align="center" class="s-page-bg" style="padding-top: 26px; background-color: #f2f2f5; color: #1f1f24;">
+              
+              <table role="presentation" cellspacing="0" cellpadding="0" border="0" align="center" style="margin: 0 auto 16px auto; border-collapse: separate;">
+                <tr>
+                    <td align="center" valign="middle" width="44" height="44" class="s-chip" bgcolor="#ffffff" style="background-color: #ffffff; background-image: linear-gradient(#ffffff, #ffffff); width: 44px; height: 44px; border-radius: 22px;">
+                      <a target="_blank" rel="noopener" style="display: block; text-decoration: none; border: 0; outline: none; color: #2932A3; line-height: 0;"><img src="d896ef62.png" width="30" height="30" alt="Instagram" border="0" style="display: block; width: 30px; height: 30px; border: 0; outline: none; text-decoration: none; margin: 7px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #2932A3;" /></a>
+                    </td>
+                    <td width="10" style="width: 10px; font-size: 0; line-height: 0;">&nbsp;</td>
+                    <td align="center" valign="middle" width="44" height="44" class="s-chip" bgcolor="#ffffff" style="background-color: #ffffff; background-image: linear-gradient(#ffffff, #ffffff); width: 44px; height: 44px; border-radius: 22px;">
+                      <a target="_blank" rel="noopener" style="display: block; text-decoration: none; border: 0; outline: none; color: #2932A3; line-height: 0;"><img src="cc6beef9.png" width="30" height="30" alt="TikTok" border="0" style="display: block; width: 30px; height: 30px; border: 0; outline: none; text-decoration: none; margin: 7px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #2932A3;" /></a>
+                    </td>
+                    <td width="10" style="width: 10px; font-size: 0; line-height: 0;">&nbsp;</td>
+                    <td align="center" valign="middle" width="44" height="44" class="s-chip" bgcolor="#ffffff" style="background-color: #ffffff; background-image: linear-gradient(#ffffff, #ffffff); width: 44px; height: 44px; border-radius: 22px;">
+                      <a target="_blank" rel="noopener" style="display: block; text-decoration: none; border: 0; outline: none; color: #2932A3; line-height: 0;"><img src="18df1352.png" width="30" height="30" alt="Facebook" border="0" style="display: block; width: 30px; height: 30px; border: 0; outline: none; text-decoration: none; margin: 7px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #2932A3;" /></a>
+                    </td>
+                    <td width="10" style="width: 10px; font-size: 0; line-height: 0;">&nbsp;</td>
+                    <td align="center" valign="middle" width="44" height="44" class="s-chip" bgcolor="#ffffff" style="background-color: #ffffff; background-image: linear-gradient(#ffffff, #ffffff); width: 44px; height: 44px; border-radius: 22px;">
+                      <a target="_blank" rel="noopener" style="display: block; text-decoration: none; border: 0; outline: none; color: #2932A3; line-height: 0;"><img src="df2d4dd3.png" width="30" height="30" alt="YouTube" border="0" style="display: block; width: 30px; height: 30px; border: 0; outline: none; text-decoration: none; margin: 7px auto; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 12px; color: #2932A3;" /></a>
+                    </td>
+                </tr>
+              </table>
+              <p class="s-page s-muted" style="margin: 0; background-color: #f2f2f5; color: #55555f; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-size: 13px; font-weight: 400; line-height: 1.6; text-align: center; "><strong>The Commons</strong><br>1081 Meyerside Dr, Unit 11, Mississauga, ON L5T 1M4<br><a class="s-page s-muted" style="background-color: #f2f2f5; color: #55555f; text-decoration: underline;">info@the-commons.ca</a></p>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
